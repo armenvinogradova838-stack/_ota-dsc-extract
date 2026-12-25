@@ -40,7 +40,7 @@ jobs:
   extract:
     # macOS 15 arm64 = macOS 15.8.2 (24H232), Darwin 24.6.0
     # 官方要求 macOS 13(Ventura)+，15 满足
-    runs-on: macos-15
+    runs-on: macos-26
     timeout-minutes: 240
 
     steps:
